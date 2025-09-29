@@ -2,7 +2,6 @@
 
 A comprehensive, modern fitness application built with Next.js, React, TypeScript, and Tailwind CSS. Features personalized workout plans, BMI calculation, progress tracking, and a beautiful, responsive UI.
 
-![Fitness App Banner](https://via.placeholder.com/1200x400/2563eb/ffffff?text=FitnessApp+-+Your+Personal+Fitness+Journey)
 
 ## ✨ Features
 
@@ -36,41 +35,6 @@ A comprehensive, modern fitness application built with Next.js, React, TypeScrip
 - Node.js 18.0 or later
 - npm or yarn package manager
 
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/DevyaniMarathe/fitness-app.git
-   cd fitness-app
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
-
-3. **Set up environment variables**
-   ```bash
-   cp .env.example .env.local
-   ```
-   
-   Edit `.env.local` with your configuration (optional for demo mode):
-   ```env
-   NEXT_PUBLIC_SUPABASE_URL=your-supabase-project-url
-   NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
-   ```
-
-4. **Run the development server**
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   ```
-
-5. **Open your browser**
-   Navigate to [http://localhost:3000](http://localhost:3000)
 
 ## 🛠️ Tech Stack
 
@@ -178,38 +142,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 - Calorie tracking
 - Nutritional guidance
 - Meal planning tools
-
-## 🤝 Contributing
-
-We welcome contributions to improve FitnessApp! Here's how you can help:
-
-### Development Setup
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Make your changes and commit: `git commit -m 'Add amazing feature'`
-4. Push to the branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
-
-### Guidelines
-- Follow the existing code style
-- Add tests for new features
-- Update documentation as needed
-- Ensure responsive design compatibility
-
-## 🚀 Deployment
-
-### Vercel (Recommended)
-```bash
-npm run build
-# Deploy to Vercel
-```
-
-### Other Platforms
-The app can be deployed to any platform that supports Next.js:
-- Netlify
-- AWS Amplify
-- Digital Ocean
-- Railway
 
 ## 📜 License
 
